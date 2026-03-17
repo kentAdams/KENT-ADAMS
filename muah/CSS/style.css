@@ -1,0 +1,62 @@
+body{
+    background-color: rgb(122, 255, 166);
+
+}
+.site-header{
+    display:flex;
+    justify-content: space-between;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    padding: 15px 40px;
+    color: aliceblue;
+}
+footer{
+    background-color: rgb(11, 236, 161);
+    text-align: center;
+    
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: rgb(60, 80, 81);
+}
+title{
+    text-align:center;
+    text-decoration: antiquewhite;
+}
+
+nav a {
+    color: rgb(82, 111, 111);
+    text-decoration:none;
+    padding:8px 16px;
+    margin:0 4px;
+    text-align: center;
+}
+article{
+    flex: 2;
+    background-color: rgb(112, 143, 135);
+    padding: 20px;
+    border-radius: 8px;
+
+}
+article h2{
+    color: black;
+    margin-bottom: 10px;
+}
+article p{
+    margin-bottom: 10px;
+}
+article image{
+    width:100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px currentColor;
+}
+aside {
+    flex: 1;
+    padding: 20px ;
+    
+}
